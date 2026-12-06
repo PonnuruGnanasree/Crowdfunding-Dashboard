@@ -3,7 +3,7 @@
 
 ## 📌 Project Overview
 
-This project is an end-to-end Crowdfunding Analytics project built using Excel, SQL (PostgreSQL), Power BI, and Tableau as part of the ExcelR Project Bootcamp.
+This project is an end-to-end Crowdfunding Analytics project built using Excel, SQL (PostgreSQL), Power BI, and Tableau.
 
 Analyzed about 366,000 Kickstarter projects (2009–2019) to understand which campaigns succeed, how much money they raise, and how goal size, category, location, and staff picks affect success.
 
