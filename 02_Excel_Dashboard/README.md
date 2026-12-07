@@ -16,3 +16,5 @@ The Excel file is **218 MB**, too large for GitHub, so it is stored on Google Dr
 
 ![Excel Dashboard](excel_1.png)
 
+![Excel Dashboard 2](excel_2.png)
+
